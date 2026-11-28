@@ -1,0 +1,7 @@
+requests>=2.31
+beautifulsoup4>=4.12
+lxml>=5.0
+urllib3>=2.0
+aiohttp>=3.9
+scrapy>=2.13
+python-dotenv>=1.0

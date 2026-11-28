@@ -1,0 +1,4 @@
+# Browser automation. Playwright also needs its browser: playwright install chromium
+# Selenium needs Chrome installed; Selenium Manager fetches ChromeDriver.
+selenium>=4.11
+playwright>=1.40

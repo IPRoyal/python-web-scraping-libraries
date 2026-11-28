@@ -1,0 +1,3 @@
+-r requirements.txt
+-r requirements-browsers.txt
+pytest>=8
